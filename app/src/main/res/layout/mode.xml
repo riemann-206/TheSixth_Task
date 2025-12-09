@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+
+    android:layout_width="match_parent"
+    android:layout_height="60dp"
+    android:padding="10dp"
+    android:orientation="horizontal">
+
+    <ImageView
+    android:id="@+id/ivAvatar"
+    android:layout_height="40dp"
+    android:layout_width="40dp"
+        android:src="@drawable/dayidong"/>
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+
+    <TextView
+        android:id="@+id/tvSender"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="发送者" />
+
+    <TextView
+        android:id="@+id/tvLastOne"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="消息内容" /><!--模板里的信息除了id一般都是随便写，具体的文本内容和图片资源会在之后运行的过程中被覆盖掉-->
+
+
+    </LinearLayout>
+
+
+
+
+
+
+
+</LinearLayout>
